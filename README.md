@@ -8,7 +8,7 @@ batas aman 0,50 g, buzzer berbunyi dan LED merah menyala — jadi kamu tahu
 kondisi mesin dari angka di layar, bukan dari bunyi yang sudah terlambat.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/X1s19zScf9Q
 
 ## Komponen
 
